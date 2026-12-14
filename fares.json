@@ -3,164 +3,28 @@
     "schema_version": "1.0",
     "currency": "EUR",
     "source": "scraper_google_flights",
-    "generated_at": "2026-12-07T16:40:57Z",
+    "generated_at": "2026-12-14T22:39:04Z",
     "skipped_days": [
-      "2027-05-22 (VCE->BRU)"
+      "2027-05-09 (BRU->VCE)",
+      "2027-05-10 (BRU->VCE)",
+      "2027-05-11 (BRU->VCE)",
+      "2027-05-12 (BRU->VCE)",
+      "2027-05-13 (BRU->VCE)",
+      "2027-05-14 (BRU->VCE)",
+      "2027-05-15 (BRU->VCE)",
+      "2027-05-22 (VCE->BRU)",
+      "2027-05-23 (VCE->BRU)",
+      "2027-05-24 (VCE->BRU)",
+      "2027-05-25 (VCE->BRU)",
+      "2027-05-26 (VCE->BRU)",
+      "2027-05-27 (VCE->BRU)",
+      "2027-05-28 (VCE->BRU)",
+      "2027-05-29 (VCE->BRU)"
     ]
   },
   "flights": [
     {
-      "flight_id": "BRU-VCE-2026-12-08-001",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-08",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 240.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-09-002",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-09",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 81.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-09-003",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-09",
-      "airline": "Brussels Airlines",
-      "departure": "20:55",
-      "arrival": "22:30",
-      "arrival_day_offset": 0,
-      "duration_min": 95,
-      "stops": 0,
-      "price": 68.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-10-004",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-10",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 61.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-10-005",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-10",
-      "airline": "Brussels Airlines",
-      "departure": "20:55",
-      "arrival": "22:30",
-      "arrival_day_offset": 0,
-      "duration_min": 95,
-      "stops": 0,
-      "price": 61.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-11-006",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-11",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 185.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-12-007",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-12",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 74.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-13-008",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-13",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 74.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-13-009",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-13",
-      "airline": "Brussels Airlines",
-      "departure": "20:55",
-      "arrival": "22:30",
-      "arrival_day_offset": 0,
-      "duration_min": 95,
-      "stops": 0,
-      "price": 61.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-14-010",
-      "origin": "BRU",
-      "destination": "VCE",
-      "date": "2026-12-14",
-      "airline": "Brussels Airlines",
-      "departure": "09:35",
-      "arrival": "11:15",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 74.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "BRU-VCE-2026-12-15-011",
+      "flight_id": "BRU-VCE-2026-12-15-001",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-15",
@@ -175,7 +39,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-16-012",
+      "flight_id": "BRU-VCE-2026-12-16-002",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-16",
@@ -190,7 +54,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-17-013",
+      "flight_id": "BRU-VCE-2026-12-17-003",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-17",
@@ -205,7 +69,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-17-014",
+      "flight_id": "BRU-VCE-2026-12-17-004",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-17",
@@ -220,7 +84,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-18-015",
+      "flight_id": "BRU-VCE-2026-12-18-005",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-18",
@@ -235,7 +99,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-18-016",
+      "flight_id": "BRU-VCE-2026-12-18-006",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-18",
@@ -250,7 +114,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-19-017",
+      "flight_id": "BRU-VCE-2026-12-19-007",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-19",
@@ -265,7 +129,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-20-018",
+      "flight_id": "BRU-VCE-2026-12-20-008",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-20",
@@ -280,7 +144,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-20-019",
+      "flight_id": "BRU-VCE-2026-12-20-009",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-20",
@@ -295,7 +159,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-21-020",
+      "flight_id": "BRU-VCE-2026-12-21-010",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-21",
@@ -310,7 +174,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-22-021",
+      "flight_id": "BRU-VCE-2026-12-22-011",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-22",
@@ -325,7 +189,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-23-022",
+      "flight_id": "BRU-VCE-2026-12-23-012",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-23",
@@ -340,7 +204,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-23-023",
+      "flight_id": "BRU-VCE-2026-12-23-013",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-23",
@@ -355,7 +219,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-24-024",
+      "flight_id": "BRU-VCE-2026-12-24-014",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-24",
@@ -370,7 +234,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-24-025",
+      "flight_id": "BRU-VCE-2026-12-24-015",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-24",
@@ -385,7 +249,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-25-026",
+      "flight_id": "BRU-VCE-2026-12-25-016",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-25",
@@ -400,7 +264,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-25-027",
+      "flight_id": "BRU-VCE-2026-12-25-017",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-25",
@@ -415,7 +279,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-26-028",
+      "flight_id": "BRU-VCE-2026-12-26-018",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-26",
@@ -430,7 +294,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-27-029",
+      "flight_id": "BRU-VCE-2026-12-27-019",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-27",
@@ -445,7 +309,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-27-030",
+      "flight_id": "BRU-VCE-2026-12-27-020",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-27",
@@ -460,7 +324,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-28-031",
+      "flight_id": "BRU-VCE-2026-12-28-021",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-28",
@@ -475,7 +339,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-29-032",
+      "flight_id": "BRU-VCE-2026-12-29-022",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-29",
@@ -490,7 +354,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-30-033",
+      "flight_id": "BRU-VCE-2026-12-30-023",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-30",
@@ -505,7 +369,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-30-034",
+      "flight_id": "BRU-VCE-2026-12-30-024",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-30",
@@ -520,7 +384,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2026-12-31-035",
+      "flight_id": "BRU-VCE-2026-12-31-025",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-31",
@@ -535,7 +399,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2026-12-31-036",
+      "flight_id": "BRU-VCE-2026-12-31-026",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2026-12-31",
@@ -550,7 +414,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-01-037",
+      "flight_id": "BRU-VCE-2027-01-01-027",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-01",
@@ -565,7 +429,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-01-038",
+      "flight_id": "BRU-VCE-2027-01-01-028",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-01",
@@ -580,7 +444,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-02-039",
+      "flight_id": "BRU-VCE-2027-01-02-029",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-02",
@@ -595,7 +459,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-03-040",
+      "flight_id": "BRU-VCE-2027-01-03-030",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-03",
@@ -610,7 +474,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-03-041",
+      "flight_id": "BRU-VCE-2027-01-03-031",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-03",
@@ -625,7 +489,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-04-042",
+      "flight_id": "BRU-VCE-2027-01-04-032",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-04",
@@ -640,7 +504,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-05-043",
+      "flight_id": "BRU-VCE-2027-01-05-033",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-05",
@@ -655,7 +519,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-06-044",
+      "flight_id": "BRU-VCE-2027-01-06-034",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-06",
@@ -670,7 +534,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-07-045",
+      "flight_id": "BRU-VCE-2027-01-07-035",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-07",
@@ -685,7 +549,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-08-046",
+      "flight_id": "BRU-VCE-2027-01-08-036",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-08",
@@ -700,7 +564,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-09-047",
+      "flight_id": "BRU-VCE-2027-01-09-037",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-09",
@@ -715,7 +579,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-10-048",
+      "flight_id": "BRU-VCE-2027-01-10-038",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-10",
@@ -730,7 +594,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-11-049",
+      "flight_id": "BRU-VCE-2027-01-11-039",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-11",
@@ -745,7 +609,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-12-050",
+      "flight_id": "BRU-VCE-2027-01-12-040",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-12",
@@ -760,7 +624,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-13-051",
+      "flight_id": "BRU-VCE-2027-01-13-041",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-13",
@@ -775,7 +639,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-14-052",
+      "flight_id": "BRU-VCE-2027-01-14-042",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-14",
@@ -790,7 +654,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-15-053",
+      "flight_id": "BRU-VCE-2027-01-15-043",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-15",
@@ -805,7 +669,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-16-054",
+      "flight_id": "BRU-VCE-2027-01-16-044",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-16",
@@ -820,7 +684,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-17-055",
+      "flight_id": "BRU-VCE-2027-01-17-045",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-17",
@@ -835,7 +699,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-18-056",
+      "flight_id": "BRU-VCE-2027-01-18-046",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-18",
@@ -850,7 +714,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-19-057",
+      "flight_id": "BRU-VCE-2027-01-19-047",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-19",
@@ -865,7 +729,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-20-058",
+      "flight_id": "BRU-VCE-2027-01-20-048",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-20",
@@ -880,7 +744,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-21-059",
+      "flight_id": "BRU-VCE-2027-01-21-049",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-21",
@@ -895,7 +759,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-22-060",
+      "flight_id": "BRU-VCE-2027-01-22-050",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-22",
@@ -910,7 +774,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-23-061",
+      "flight_id": "BRU-VCE-2027-01-23-051",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-23",
@@ -925,7 +789,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-24-062",
+      "flight_id": "BRU-VCE-2027-01-24-052",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-24",
@@ -940,7 +804,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-25-063",
+      "flight_id": "BRU-VCE-2027-01-25-053",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-25",
@@ -955,7 +819,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-26-064",
+      "flight_id": "BRU-VCE-2027-01-26-054",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-26",
@@ -970,7 +834,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-27-065",
+      "flight_id": "BRU-VCE-2027-01-27-055",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-27",
@@ -985,7 +849,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-27-066",
+      "flight_id": "BRU-VCE-2027-01-27-056",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-27",
@@ -1000,7 +864,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-28-067",
+      "flight_id": "BRU-VCE-2027-01-28-057",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-28",
@@ -1015,7 +879,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-28-068",
+      "flight_id": "BRU-VCE-2027-01-28-058",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-28",
@@ -1030,7 +894,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-29-069",
+      "flight_id": "BRU-VCE-2027-01-29-059",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-29",
@@ -1045,7 +909,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-29-070",
+      "flight_id": "BRU-VCE-2027-01-29-060",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-29",
@@ -1060,7 +924,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-30-071",
+      "flight_id": "BRU-VCE-2027-01-30-061",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-30",
@@ -1075,7 +939,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-01-31-072",
+      "flight_id": "BRU-VCE-2027-01-31-062",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-31",
@@ -1090,7 +954,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-01-31-073",
+      "flight_id": "BRU-VCE-2027-01-31-063",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-01-31",
@@ -1105,7 +969,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-01-074",
+      "flight_id": "BRU-VCE-2027-02-01-064",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-01",
@@ -1120,7 +984,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-02-075",
+      "flight_id": "BRU-VCE-2027-02-02-065",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-02",
@@ -1135,7 +999,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-03-076",
+      "flight_id": "BRU-VCE-2027-02-03-066",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-03",
@@ -1150,7 +1014,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-03-077",
+      "flight_id": "BRU-VCE-2027-02-03-067",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-03",
@@ -1165,7 +1029,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-04-078",
+      "flight_id": "BRU-VCE-2027-02-04-068",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-04",
@@ -1180,7 +1044,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-04-079",
+      "flight_id": "BRU-VCE-2027-02-04-069",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-04",
@@ -1195,7 +1059,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-05-080",
+      "flight_id": "BRU-VCE-2027-02-05-070",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-05",
@@ -1210,7 +1074,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-05-081",
+      "flight_id": "BRU-VCE-2027-02-05-071",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-05",
@@ -1225,7 +1089,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-06-082",
+      "flight_id": "BRU-VCE-2027-02-06-072",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-06",
@@ -1240,7 +1104,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-07-083",
+      "flight_id": "BRU-VCE-2027-02-07-073",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-07",
@@ -1255,7 +1119,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-07-084",
+      "flight_id": "BRU-VCE-2027-02-07-074",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-07",
@@ -1270,7 +1134,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-08-085",
+      "flight_id": "BRU-VCE-2027-02-08-075",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-08",
@@ -1285,7 +1149,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-09-086",
+      "flight_id": "BRU-VCE-2027-02-09-076",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-09",
@@ -1300,7 +1164,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-10-087",
+      "flight_id": "BRU-VCE-2027-02-10-077",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-10",
@@ -1315,7 +1179,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-10-088",
+      "flight_id": "BRU-VCE-2027-02-10-078",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-10",
@@ -1330,7 +1194,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-11-089",
+      "flight_id": "BRU-VCE-2027-02-11-079",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-11",
@@ -1345,7 +1209,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-11-090",
+      "flight_id": "BRU-VCE-2027-02-11-080",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-11",
@@ -1360,7 +1224,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-12-091",
+      "flight_id": "BRU-VCE-2027-02-12-081",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-12",
@@ -1375,7 +1239,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-12-092",
+      "flight_id": "BRU-VCE-2027-02-12-082",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-12",
@@ -1390,7 +1254,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-13-093",
+      "flight_id": "BRU-VCE-2027-02-13-083",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-13",
@@ -1405,7 +1269,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-14-094",
+      "flight_id": "BRU-VCE-2027-02-14-084",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-14",
@@ -1420,7 +1284,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-14-095",
+      "flight_id": "BRU-VCE-2027-02-14-085",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-14",
@@ -1435,7 +1299,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-15-096",
+      "flight_id": "BRU-VCE-2027-02-15-086",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-15",
@@ -1450,7 +1314,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-16-097",
+      "flight_id": "BRU-VCE-2027-02-16-087",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-16",
@@ -1465,7 +1329,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-17-098",
+      "flight_id": "BRU-VCE-2027-02-17-088",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-17",
@@ -1480,7 +1344,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-17-099",
+      "flight_id": "BRU-VCE-2027-02-17-089",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-17",
@@ -1495,7 +1359,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-18-100",
+      "flight_id": "BRU-VCE-2027-02-18-090",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-18",
@@ -1510,7 +1374,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-18-101",
+      "flight_id": "BRU-VCE-2027-02-18-091",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-18",
@@ -1525,7 +1389,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-19-102",
+      "flight_id": "BRU-VCE-2027-02-19-092",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-19",
@@ -1540,7 +1404,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-19-103",
+      "flight_id": "BRU-VCE-2027-02-19-093",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-19",
@@ -1555,7 +1419,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-20-104",
+      "flight_id": "BRU-VCE-2027-02-20-094",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-20",
@@ -1570,7 +1434,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-21-105",
+      "flight_id": "BRU-VCE-2027-02-21-095",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-21",
@@ -1585,7 +1449,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-21-106",
+      "flight_id": "BRU-VCE-2027-02-21-096",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-21",
@@ -1600,7 +1464,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-22-107",
+      "flight_id": "BRU-VCE-2027-02-22-097",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-22",
@@ -1615,7 +1479,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-23-108",
+      "flight_id": "BRU-VCE-2027-02-23-098",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-23",
@@ -1630,7 +1494,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-24-109",
+      "flight_id": "BRU-VCE-2027-02-24-099",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-24",
@@ -1645,7 +1509,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-24-110",
+      "flight_id": "BRU-VCE-2027-02-24-100",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-24",
@@ -1660,7 +1524,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-25-111",
+      "flight_id": "BRU-VCE-2027-02-25-101",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-25",
@@ -1675,7 +1539,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-25-112",
+      "flight_id": "BRU-VCE-2027-02-25-102",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-25",
@@ -1690,7 +1554,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-26-113",
+      "flight_id": "BRU-VCE-2027-02-26-103",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-26",
@@ -1705,7 +1569,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-26-114",
+      "flight_id": "BRU-VCE-2027-02-26-104",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-26",
@@ -1720,7 +1584,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-27-115",
+      "flight_id": "BRU-VCE-2027-02-27-105",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-27",
@@ -1735,7 +1599,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-02-28-116",
+      "flight_id": "BRU-VCE-2027-02-28-106",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-28",
@@ -1750,7 +1614,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-02-28-117",
+      "flight_id": "BRU-VCE-2027-02-28-107",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-02-28",
@@ -1765,7 +1629,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-01-118",
+      "flight_id": "BRU-VCE-2027-03-01-108",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-01",
@@ -1780,7 +1644,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-02-119",
+      "flight_id": "BRU-VCE-2027-03-02-109",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-02",
@@ -1795,7 +1659,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-03-120",
+      "flight_id": "BRU-VCE-2027-03-03-110",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-03",
@@ -1810,7 +1674,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-03-121",
+      "flight_id": "BRU-VCE-2027-03-03-111",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-03",
@@ -1825,7 +1689,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-04-122",
+      "flight_id": "BRU-VCE-2027-03-04-112",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-04",
@@ -1840,7 +1704,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-04-123",
+      "flight_id": "BRU-VCE-2027-03-04-113",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-04",
@@ -1855,7 +1719,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-05-124",
+      "flight_id": "BRU-VCE-2027-03-05-114",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-05",
@@ -1870,7 +1734,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-05-125",
+      "flight_id": "BRU-VCE-2027-03-05-115",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-05",
@@ -1885,7 +1749,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-06-126",
+      "flight_id": "BRU-VCE-2027-03-06-116",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-06",
@@ -1900,7 +1764,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-07-127",
+      "flight_id": "BRU-VCE-2027-03-07-117",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-07",
@@ -1915,7 +1779,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-07-128",
+      "flight_id": "BRU-VCE-2027-03-07-118",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-07",
@@ -1930,7 +1794,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-08-129",
+      "flight_id": "BRU-VCE-2027-03-08-119",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-08",
@@ -1945,7 +1809,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-09-130",
+      "flight_id": "BRU-VCE-2027-03-09-120",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-09",
@@ -1960,7 +1824,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-10-131",
+      "flight_id": "BRU-VCE-2027-03-10-121",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-10",
@@ -1975,7 +1839,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-10-132",
+      "flight_id": "BRU-VCE-2027-03-10-122",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-10",
@@ -1990,7 +1854,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-11-133",
+      "flight_id": "BRU-VCE-2027-03-11-123",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-11",
@@ -2005,7 +1869,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-11-134",
+      "flight_id": "BRU-VCE-2027-03-11-124",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-11",
@@ -2020,7 +1884,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-12-135",
+      "flight_id": "BRU-VCE-2027-03-12-125",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-12",
@@ -2035,7 +1899,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-12-136",
+      "flight_id": "BRU-VCE-2027-03-12-126",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-12",
@@ -2050,7 +1914,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-13-137",
+      "flight_id": "BRU-VCE-2027-03-13-127",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-13",
@@ -2065,7 +1929,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-14-138",
+      "flight_id": "BRU-VCE-2027-03-14-128",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-14",
@@ -2080,7 +1944,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-14-139",
+      "flight_id": "BRU-VCE-2027-03-14-129",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-14",
@@ -2095,7 +1959,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-15-140",
+      "flight_id": "BRU-VCE-2027-03-15-130",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-15",
@@ -2110,7 +1974,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-16-141",
+      "flight_id": "BRU-VCE-2027-03-16-131",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-16",
@@ -2125,7 +1989,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-17-142",
+      "flight_id": "BRU-VCE-2027-03-17-132",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-17",
@@ -2140,7 +2004,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-17-143",
+      "flight_id": "BRU-VCE-2027-03-17-133",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-17",
@@ -2155,7 +2019,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-18-144",
+      "flight_id": "BRU-VCE-2027-03-18-134",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-18",
@@ -2170,7 +2034,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-18-145",
+      "flight_id": "BRU-VCE-2027-03-18-135",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-18",
@@ -2185,7 +2049,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-19-146",
+      "flight_id": "BRU-VCE-2027-03-19-136",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-19",
@@ -2200,7 +2064,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-19-147",
+      "flight_id": "BRU-VCE-2027-03-19-137",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-19",
@@ -2215,7 +2079,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-20-148",
+      "flight_id": "BRU-VCE-2027-03-20-138",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-20",
@@ -2230,7 +2094,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-21-149",
+      "flight_id": "BRU-VCE-2027-03-21-139",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-21",
@@ -2245,7 +2109,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-21-150",
+      "flight_id": "BRU-VCE-2027-03-21-140",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-21",
@@ -2260,7 +2124,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-22-151",
+      "flight_id": "BRU-VCE-2027-03-22-141",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-22",
@@ -2275,7 +2139,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-23-152",
+      "flight_id": "BRU-VCE-2027-03-23-142",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-23",
@@ -2290,7 +2154,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-24-153",
+      "flight_id": "BRU-VCE-2027-03-24-143",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-24",
@@ -2305,7 +2169,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-24-154",
+      "flight_id": "BRU-VCE-2027-03-24-144",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-24",
@@ -2320,7 +2184,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-25-155",
+      "flight_id": "BRU-VCE-2027-03-25-145",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-25",
@@ -2335,7 +2199,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-25-156",
+      "flight_id": "BRU-VCE-2027-03-25-146",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-25",
@@ -2350,7 +2214,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-26-157",
+      "flight_id": "BRU-VCE-2027-03-26-147",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-26",
@@ -2365,7 +2229,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-26-158",
+      "flight_id": "BRU-VCE-2027-03-26-148",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-26",
@@ -2380,7 +2244,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-27-159",
+      "flight_id": "BRU-VCE-2027-03-27-149",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-27",
@@ -2395,7 +2259,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-28-160",
+      "flight_id": "BRU-VCE-2027-03-28-150",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-28",
@@ -2410,7 +2274,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-28-161",
+      "flight_id": "BRU-VCE-2027-03-28-151",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-28",
@@ -2425,7 +2289,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-29-162",
+      "flight_id": "BRU-VCE-2027-03-29-152",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-29",
@@ -2440,7 +2304,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-30-163",
+      "flight_id": "BRU-VCE-2027-03-30-153",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-30",
@@ -2455,7 +2319,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-03-31-164",
+      "flight_id": "BRU-VCE-2027-03-31-154",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-31",
@@ -2470,7 +2334,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-03-31-165",
+      "flight_id": "BRU-VCE-2027-03-31-155",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-03-31",
@@ -2485,7 +2349,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-01-166",
+      "flight_id": "BRU-VCE-2027-04-01-156",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-01",
@@ -2500,7 +2364,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-01-167",
+      "flight_id": "BRU-VCE-2027-04-01-157",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-01",
@@ -2515,7 +2379,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-02-168",
+      "flight_id": "BRU-VCE-2027-04-02-158",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-02",
@@ -2530,7 +2394,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-02-169",
+      "flight_id": "BRU-VCE-2027-04-02-159",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-02",
@@ -2545,7 +2409,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-02-170",
+      "flight_id": "BRU-VCE-2027-04-02-160",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-02",
@@ -2560,7 +2424,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-03-171",
+      "flight_id": "BRU-VCE-2027-04-03-161",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-03",
@@ -2575,7 +2439,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-04-172",
+      "flight_id": "BRU-VCE-2027-04-04-162",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-04",
@@ -2590,7 +2454,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-04-173",
+      "flight_id": "BRU-VCE-2027-04-04-163",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-04",
@@ -2605,7 +2469,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-04-174",
+      "flight_id": "BRU-VCE-2027-04-04-164",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-04",
@@ -2620,7 +2484,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-05-175",
+      "flight_id": "BRU-VCE-2027-04-05-165",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-05",
@@ -2635,7 +2499,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-06-176",
+      "flight_id": "BRU-VCE-2027-04-06-166",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-06",
@@ -2650,7 +2514,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-07-177",
+      "flight_id": "BRU-VCE-2027-04-07-167",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-07",
@@ -2665,7 +2529,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-07-178",
+      "flight_id": "BRU-VCE-2027-04-07-168",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-07",
@@ -2680,7 +2544,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-08-179",
+      "flight_id": "BRU-VCE-2027-04-08-169",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-08",
@@ -2695,7 +2559,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-08-180",
+      "flight_id": "BRU-VCE-2027-04-08-170",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-08",
@@ -2710,7 +2574,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-09-181",
+      "flight_id": "BRU-VCE-2027-04-09-171",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-09",
@@ -2725,7 +2589,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-09-182",
+      "flight_id": "BRU-VCE-2027-04-09-172",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-09",
@@ -2740,7 +2604,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-09-183",
+      "flight_id": "BRU-VCE-2027-04-09-173",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-09",
@@ -2755,7 +2619,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-10-184",
+      "flight_id": "BRU-VCE-2027-04-10-174",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-10",
@@ -2770,7 +2634,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-11-185",
+      "flight_id": "BRU-VCE-2027-04-11-175",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-11",
@@ -2785,7 +2649,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-11-186",
+      "flight_id": "BRU-VCE-2027-04-11-176",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-11",
@@ -2800,7 +2664,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-11-187",
+      "flight_id": "BRU-VCE-2027-04-11-177",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-11",
@@ -2815,7 +2679,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-12-188",
+      "flight_id": "BRU-VCE-2027-04-12-178",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-12",
@@ -2830,7 +2694,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-13-189",
+      "flight_id": "BRU-VCE-2027-04-13-179",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-13",
@@ -2845,7 +2709,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-14-190",
+      "flight_id": "BRU-VCE-2027-04-14-180",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-14",
@@ -2860,7 +2724,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-14-191",
+      "flight_id": "BRU-VCE-2027-04-14-181",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-14",
@@ -2875,7 +2739,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-15-192",
+      "flight_id": "BRU-VCE-2027-04-15-182",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-15",
@@ -2890,7 +2754,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-15-193",
+      "flight_id": "BRU-VCE-2027-04-15-183",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-15",
@@ -2905,7 +2769,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-16-194",
+      "flight_id": "BRU-VCE-2027-04-16-184",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-16",
@@ -2920,7 +2784,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-16-195",
+      "flight_id": "BRU-VCE-2027-04-16-185",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-16",
@@ -2935,7 +2799,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-17-196",
+      "flight_id": "BRU-VCE-2027-04-17-186",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-17",
@@ -2950,7 +2814,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-18-197",
+      "flight_id": "BRU-VCE-2027-04-18-187",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-18",
@@ -2965,7 +2829,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-18-198",
+      "flight_id": "BRU-VCE-2027-04-18-188",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-18",
@@ -2980,7 +2844,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-19-199",
+      "flight_id": "BRU-VCE-2027-04-19-189",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-19",
@@ -2995,7 +2859,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-20-200",
+      "flight_id": "BRU-VCE-2027-04-20-190",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-20",
@@ -3010,7 +2874,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-21-201",
+      "flight_id": "BRU-VCE-2027-04-21-191",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-21",
@@ -3025,7 +2889,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-21-202",
+      "flight_id": "BRU-VCE-2027-04-21-192",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-21",
@@ -3040,7 +2904,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-22-203",
+      "flight_id": "BRU-VCE-2027-04-22-193",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-22",
@@ -3055,7 +2919,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-22-204",
+      "flight_id": "BRU-VCE-2027-04-22-194",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-22",
@@ -3070,7 +2934,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-23-205",
+      "flight_id": "BRU-VCE-2027-04-23-195",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-23",
@@ -3085,7 +2949,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-23-206",
+      "flight_id": "BRU-VCE-2027-04-23-196",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-23",
@@ -3100,7 +2964,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-24-207",
+      "flight_id": "BRU-VCE-2027-04-24-197",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-24",
@@ -3115,7 +2979,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-25-208",
+      "flight_id": "BRU-VCE-2027-04-25-198",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-25",
@@ -3130,7 +2994,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-25-209",
+      "flight_id": "BRU-VCE-2027-04-25-199",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-25",
@@ -3145,7 +3009,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-26-210",
+      "flight_id": "BRU-VCE-2027-04-26-200",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-26",
@@ -3160,7 +3024,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-27-211",
+      "flight_id": "BRU-VCE-2027-04-27-201",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-27",
@@ -3175,7 +3039,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-28-212",
+      "flight_id": "BRU-VCE-2027-04-28-202",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-28",
@@ -3190,7 +3054,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-28-213",
+      "flight_id": "BRU-VCE-2027-04-28-203",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-28",
@@ -3205,7 +3069,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-29-214",
+      "flight_id": "BRU-VCE-2027-04-29-204",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-29",
@@ -3220,7 +3084,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-29-215",
+      "flight_id": "BRU-VCE-2027-04-29-205",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-29",
@@ -3235,7 +3099,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-04-30-216",
+      "flight_id": "BRU-VCE-2027-04-30-206",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-30",
@@ -3250,7 +3114,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-04-30-217",
+      "flight_id": "BRU-VCE-2027-04-30-207",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-04-30",
@@ -3265,7 +3129,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-01-218",
+      "flight_id": "BRU-VCE-2027-05-01-208",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-01",
@@ -3280,7 +3144,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-02-219",
+      "flight_id": "BRU-VCE-2027-05-02-209",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-02",
@@ -3295,7 +3159,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-05-02-220",
+      "flight_id": "BRU-VCE-2027-05-02-210",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-02",
@@ -3310,7 +3174,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-03-221",
+      "flight_id": "BRU-VCE-2027-05-03-211",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-03",
@@ -3325,7 +3189,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-04-222",
+      "flight_id": "BRU-VCE-2027-05-04-212",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-04",
@@ -3340,7 +3204,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-05-223",
+      "flight_id": "BRU-VCE-2027-05-05-213",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-05",
@@ -3355,7 +3219,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-05-05-224",
+      "flight_id": "BRU-VCE-2027-05-05-214",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-05",
@@ -3370,7 +3234,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-06-225",
+      "flight_id": "BRU-VCE-2027-05-06-215",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-06",
@@ -3385,7 +3249,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-05-06-226",
+      "flight_id": "BRU-VCE-2027-05-06-216",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-06",
@@ -3400,7 +3264,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-05-06-227",
+      "flight_id": "BRU-VCE-2027-05-06-217",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-06",
@@ -3415,7 +3279,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-07-228",
+      "flight_id": "BRU-VCE-2027-05-07-218",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-07",
@@ -3430,7 +3294,7 @@
       "is_best": false
     },
     {
-      "flight_id": "BRU-VCE-2027-05-07-229",
+      "flight_id": "BRU-VCE-2027-05-07-219",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-07",
@@ -3445,7 +3309,7 @@
       "is_best": true
     },
     {
-      "flight_id": "BRU-VCE-2027-05-08-230",
+      "flight_id": "BRU-VCE-2027-05-08-220",
       "origin": "BRU",
       "destination": "VCE",
       "date": "2027-05-08",
@@ -3460,157 +3324,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-08-001",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-08",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-09-002",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-09",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-10-003",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-10",
-      "airline": "Brussels Airlines",
-      "departure": "06:40",
-      "arrival": "08:30",
-      "arrival_day_offset": 0,
-      "duration_min": 110,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-10-004",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-10",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-11-005",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-11",
-      "airline": "Brussels Airlines",
-      "departure": "06:40",
-      "arrival": "08:30",
-      "arrival_day_offset": 0,
-      "duration_min": 110,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-11-006",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-11",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-12-007",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-12",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-13-008",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-13",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-14-009",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-14",
-      "airline": "Brussels Airlines",
-      "departure": "06:40",
-      "arrival": "08:30",
-      "arrival_day_offset": 0,
-      "duration_min": 110,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": true
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-14-010",
-      "origin": "VCE",
-      "destination": "BRU",
-      "date": "2026-12-14",
-      "airline": "Brussels Airlines",
-      "departure": "12:05",
-      "arrival": "13:45",
-      "arrival_day_offset": 0,
-      "duration_min": 100,
-      "stops": 0,
-      "price": 93.0,
-      "currency": "EUR",
-      "is_best": false
-    },
-    {
-      "flight_id": "VCE-BRU-2026-12-15-011",
+      "flight_id": "VCE-BRU-2026-12-15-001",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-15",
@@ -3625,7 +3339,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-16-012",
+      "flight_id": "VCE-BRU-2026-12-16-002",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-16",
@@ -3640,7 +3354,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-17-013",
+      "flight_id": "VCE-BRU-2026-12-17-003",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-17",
@@ -3655,7 +3369,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-18-014",
+      "flight_id": "VCE-BRU-2026-12-18-004",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-18",
@@ -3670,7 +3384,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-18-015",
+      "flight_id": "VCE-BRU-2026-12-18-005",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-18",
@@ -3685,7 +3399,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-19-016",
+      "flight_id": "VCE-BRU-2026-12-19-006",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-19",
@@ -3700,7 +3414,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-19-017",
+      "flight_id": "VCE-BRU-2026-12-19-007",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-19",
@@ -3715,7 +3429,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-20-018",
+      "flight_id": "VCE-BRU-2026-12-20-008",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-20",
@@ -3730,7 +3444,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-21-019",
+      "flight_id": "VCE-BRU-2026-12-21-009",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-21",
@@ -3745,7 +3459,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-21-020",
+      "flight_id": "VCE-BRU-2026-12-21-010",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-21",
@@ -3760,7 +3474,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-22-021",
+      "flight_id": "VCE-BRU-2026-12-22-011",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-22",
@@ -3775,7 +3489,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-23-022",
+      "flight_id": "VCE-BRU-2026-12-23-012",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-23",
@@ -3790,7 +3504,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-24-023",
+      "flight_id": "VCE-BRU-2026-12-24-013",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-24",
@@ -3805,7 +3519,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-24-024",
+      "flight_id": "VCE-BRU-2026-12-24-014",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-24",
@@ -3820,7 +3534,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-25-025",
+      "flight_id": "VCE-BRU-2026-12-25-015",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-25",
@@ -3835,7 +3549,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-25-026",
+      "flight_id": "VCE-BRU-2026-12-25-016",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-25",
@@ -3850,7 +3564,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-26-027",
+      "flight_id": "VCE-BRU-2026-12-26-017",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-26",
@@ -3865,7 +3579,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-26-028",
+      "flight_id": "VCE-BRU-2026-12-26-018",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-26",
@@ -3880,7 +3594,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-27-029",
+      "flight_id": "VCE-BRU-2026-12-27-019",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-27",
@@ -3895,7 +3609,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-28-030",
+      "flight_id": "VCE-BRU-2026-12-28-020",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-28",
@@ -3910,7 +3624,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-28-031",
+      "flight_id": "VCE-BRU-2026-12-28-021",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-28",
@@ -3925,7 +3639,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2026-12-29-032",
+      "flight_id": "VCE-BRU-2026-12-29-022",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-29",
@@ -3940,7 +3654,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-30-033",
+      "flight_id": "VCE-BRU-2026-12-30-023",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-30",
@@ -3955,7 +3669,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-31-034",
+      "flight_id": "VCE-BRU-2026-12-31-024",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-31",
@@ -3970,7 +3684,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2026-12-31-035",
+      "flight_id": "VCE-BRU-2026-12-31-025",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2026-12-31",
@@ -3985,7 +3699,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-01-036",
+      "flight_id": "VCE-BRU-2027-01-01-026",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-01",
@@ -4000,7 +3714,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-01-037",
+      "flight_id": "VCE-BRU-2027-01-01-027",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-01",
@@ -4015,7 +3729,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-02-038",
+      "flight_id": "VCE-BRU-2027-01-02-028",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-02",
@@ -4030,7 +3744,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-02-039",
+      "flight_id": "VCE-BRU-2027-01-02-029",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-02",
@@ -4045,7 +3759,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-03-040",
+      "flight_id": "VCE-BRU-2027-01-03-030",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-03",
@@ -4060,7 +3774,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-04-041",
+      "flight_id": "VCE-BRU-2027-01-04-031",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-04",
@@ -4075,7 +3789,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-04-042",
+      "flight_id": "VCE-BRU-2027-01-04-032",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-04",
@@ -4090,7 +3804,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-05-043",
+      "flight_id": "VCE-BRU-2027-01-05-033",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-05",
@@ -4105,7 +3819,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-06-044",
+      "flight_id": "VCE-BRU-2027-01-06-034",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-06",
@@ -4120,7 +3834,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-07-045",
+      "flight_id": "VCE-BRU-2027-01-07-035",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-07",
@@ -4135,7 +3849,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-08-046",
+      "flight_id": "VCE-BRU-2027-01-08-036",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-08",
@@ -4150,7 +3864,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-09-047",
+      "flight_id": "VCE-BRU-2027-01-09-037",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-09",
@@ -4165,7 +3879,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-10-048",
+      "flight_id": "VCE-BRU-2027-01-10-038",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-10",
@@ -4180,7 +3894,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-11-049",
+      "flight_id": "VCE-BRU-2027-01-11-039",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-11",
@@ -4195,7 +3909,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-12-050",
+      "flight_id": "VCE-BRU-2027-01-12-040",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-12",
@@ -4210,7 +3924,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-13-051",
+      "flight_id": "VCE-BRU-2027-01-13-041",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-13",
@@ -4225,7 +3939,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-14-052",
+      "flight_id": "VCE-BRU-2027-01-14-042",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-14",
@@ -4240,7 +3954,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-15-053",
+      "flight_id": "VCE-BRU-2027-01-15-043",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-15",
@@ -4255,7 +3969,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-16-054",
+      "flight_id": "VCE-BRU-2027-01-16-044",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-16",
@@ -4270,7 +3984,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-17-055",
+      "flight_id": "VCE-BRU-2027-01-17-045",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-17",
@@ -4285,7 +3999,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-18-056",
+      "flight_id": "VCE-BRU-2027-01-18-046",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-18",
@@ -4300,7 +4014,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-19-057",
+      "flight_id": "VCE-BRU-2027-01-19-047",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-19",
@@ -4315,7 +4029,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-20-058",
+      "flight_id": "VCE-BRU-2027-01-20-048",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-20",
@@ -4330,7 +4044,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-21-059",
+      "flight_id": "VCE-BRU-2027-01-21-049",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-21",
@@ -4345,7 +4059,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-22-060",
+      "flight_id": "VCE-BRU-2027-01-22-050",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-22",
@@ -4360,7 +4074,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-23-061",
+      "flight_id": "VCE-BRU-2027-01-23-051",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-23",
@@ -4375,7 +4089,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-24-062",
+      "flight_id": "VCE-BRU-2027-01-24-052",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-24",
@@ -4390,7 +4104,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-25-063",
+      "flight_id": "VCE-BRU-2027-01-25-053",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-25",
@@ -4405,7 +4119,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-26-064",
+      "flight_id": "VCE-BRU-2027-01-26-054",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-26",
@@ -4420,7 +4134,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-27-065",
+      "flight_id": "VCE-BRU-2027-01-27-055",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-27",
@@ -4435,7 +4149,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-28-066",
+      "flight_id": "VCE-BRU-2027-01-28-056",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-28",
@@ -4450,7 +4164,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-28-067",
+      "flight_id": "VCE-BRU-2027-01-28-057",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-28",
@@ -4465,7 +4179,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-29-068",
+      "flight_id": "VCE-BRU-2027-01-29-058",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-29",
@@ -4480,7 +4194,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-29-069",
+      "flight_id": "VCE-BRU-2027-01-29-059",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-29",
@@ -4495,7 +4209,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-30-070",
+      "flight_id": "VCE-BRU-2027-01-30-060",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-30",
@@ -4510,7 +4224,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-01-30-071",
+      "flight_id": "VCE-BRU-2027-01-30-061",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-30",
@@ -4525,7 +4239,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-01-31-072",
+      "flight_id": "VCE-BRU-2027-01-31-062",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-01-31",
@@ -4540,7 +4254,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-01-073",
+      "flight_id": "VCE-BRU-2027-02-01-063",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-01",
@@ -4555,7 +4269,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-01-074",
+      "flight_id": "VCE-BRU-2027-02-01-064",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-01",
@@ -4570,7 +4284,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-02-075",
+      "flight_id": "VCE-BRU-2027-02-02-065",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-02",
@@ -4585,7 +4299,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-03-076",
+      "flight_id": "VCE-BRU-2027-02-03-066",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-03",
@@ -4600,7 +4314,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-04-077",
+      "flight_id": "VCE-BRU-2027-02-04-067",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-04",
@@ -4615,7 +4329,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-04-078",
+      "flight_id": "VCE-BRU-2027-02-04-068",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-04",
@@ -4630,7 +4344,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-05-079",
+      "flight_id": "VCE-BRU-2027-02-05-069",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-05",
@@ -4645,7 +4359,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-05-080",
+      "flight_id": "VCE-BRU-2027-02-05-070",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-05",
@@ -4660,7 +4374,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-06-081",
+      "flight_id": "VCE-BRU-2027-02-06-071",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-06",
@@ -4675,7 +4389,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-06-082",
+      "flight_id": "VCE-BRU-2027-02-06-072",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-06",
@@ -4690,7 +4404,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-07-083",
+      "flight_id": "VCE-BRU-2027-02-07-073",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-07",
@@ -4705,7 +4419,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-08-084",
+      "flight_id": "VCE-BRU-2027-02-08-074",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-08",
@@ -4720,7 +4434,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-08-085",
+      "flight_id": "VCE-BRU-2027-02-08-075",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-08",
@@ -4735,7 +4449,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-09-086",
+      "flight_id": "VCE-BRU-2027-02-09-076",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-09",
@@ -4750,7 +4464,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-10-087",
+      "flight_id": "VCE-BRU-2027-02-10-077",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-10",
@@ -4765,7 +4479,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-11-088",
+      "flight_id": "VCE-BRU-2027-02-11-078",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-11",
@@ -4780,7 +4494,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-11-089",
+      "flight_id": "VCE-BRU-2027-02-11-079",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-11",
@@ -4795,7 +4509,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-12-090",
+      "flight_id": "VCE-BRU-2027-02-12-080",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-12",
@@ -4810,7 +4524,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-12-091",
+      "flight_id": "VCE-BRU-2027-02-12-081",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-12",
@@ -4825,7 +4539,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-13-092",
+      "flight_id": "VCE-BRU-2027-02-13-082",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-13",
@@ -4840,7 +4554,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-13-093",
+      "flight_id": "VCE-BRU-2027-02-13-083",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-13",
@@ -4855,7 +4569,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-14-094",
+      "flight_id": "VCE-BRU-2027-02-14-084",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-14",
@@ -4870,7 +4584,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-15-095",
+      "flight_id": "VCE-BRU-2027-02-15-085",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-15",
@@ -4885,7 +4599,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-15-096",
+      "flight_id": "VCE-BRU-2027-02-15-086",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-15",
@@ -4900,7 +4614,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-16-097",
+      "flight_id": "VCE-BRU-2027-02-16-087",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-16",
@@ -4915,7 +4629,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-17-098",
+      "flight_id": "VCE-BRU-2027-02-17-088",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-17",
@@ -4930,7 +4644,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-18-099",
+      "flight_id": "VCE-BRU-2027-02-18-089",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-18",
@@ -4945,7 +4659,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-18-100",
+      "flight_id": "VCE-BRU-2027-02-18-090",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-18",
@@ -4960,7 +4674,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-19-101",
+      "flight_id": "VCE-BRU-2027-02-19-091",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-19",
@@ -4975,7 +4689,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-19-102",
+      "flight_id": "VCE-BRU-2027-02-19-092",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-19",
@@ -4990,7 +4704,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-20-103",
+      "flight_id": "VCE-BRU-2027-02-20-093",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-20",
@@ -5005,7 +4719,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-20-104",
+      "flight_id": "VCE-BRU-2027-02-20-094",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-20",
@@ -5020,7 +4734,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-21-105",
+      "flight_id": "VCE-BRU-2027-02-21-095",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-21",
@@ -5035,7 +4749,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-22-106",
+      "flight_id": "VCE-BRU-2027-02-22-096",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-22",
@@ -5050,7 +4764,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-22-107",
+      "flight_id": "VCE-BRU-2027-02-22-097",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-22",
@@ -5065,7 +4779,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-23-108",
+      "flight_id": "VCE-BRU-2027-02-23-098",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-23",
@@ -5080,7 +4794,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-24-109",
+      "flight_id": "VCE-BRU-2027-02-24-099",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-24",
@@ -5095,7 +4809,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-25-110",
+      "flight_id": "VCE-BRU-2027-02-25-100",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-25",
@@ -5110,7 +4824,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-25-111",
+      "flight_id": "VCE-BRU-2027-02-25-101",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-25",
@@ -5125,7 +4839,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-26-112",
+      "flight_id": "VCE-BRU-2027-02-26-102",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-26",
@@ -5140,7 +4854,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-26-113",
+      "flight_id": "VCE-BRU-2027-02-26-103",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-26",
@@ -5155,7 +4869,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-27-114",
+      "flight_id": "VCE-BRU-2027-02-27-104",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-27",
@@ -5170,7 +4884,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-02-27-115",
+      "flight_id": "VCE-BRU-2027-02-27-105",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-27",
@@ -5185,7 +4899,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-02-28-116",
+      "flight_id": "VCE-BRU-2027-02-28-106",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-02-28",
@@ -5200,7 +4914,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-01-117",
+      "flight_id": "VCE-BRU-2027-03-01-107",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-01",
@@ -5215,7 +4929,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-01-118",
+      "flight_id": "VCE-BRU-2027-03-01-108",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-01",
@@ -5230,7 +4944,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-02-119",
+      "flight_id": "VCE-BRU-2027-03-02-109",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-02",
@@ -5245,7 +4959,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-03-120",
+      "flight_id": "VCE-BRU-2027-03-03-110",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-03",
@@ -5260,7 +4974,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-04-121",
+      "flight_id": "VCE-BRU-2027-03-04-111",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-04",
@@ -5275,7 +4989,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-04-122",
+      "flight_id": "VCE-BRU-2027-03-04-112",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-04",
@@ -5290,7 +5004,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-05-123",
+      "flight_id": "VCE-BRU-2027-03-05-113",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-05",
@@ -5305,7 +5019,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-05-124",
+      "flight_id": "VCE-BRU-2027-03-05-114",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-05",
@@ -5320,7 +5034,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-06-125",
+      "flight_id": "VCE-BRU-2027-03-06-115",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-06",
@@ -5335,7 +5049,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-06-126",
+      "flight_id": "VCE-BRU-2027-03-06-116",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-06",
@@ -5350,7 +5064,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-07-127",
+      "flight_id": "VCE-BRU-2027-03-07-117",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-07",
@@ -5365,7 +5079,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-08-128",
+      "flight_id": "VCE-BRU-2027-03-08-118",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-08",
@@ -5380,7 +5094,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-08-129",
+      "flight_id": "VCE-BRU-2027-03-08-119",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-08",
@@ -5395,7 +5109,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-09-130",
+      "flight_id": "VCE-BRU-2027-03-09-120",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-09",
@@ -5410,7 +5124,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-10-131",
+      "flight_id": "VCE-BRU-2027-03-10-121",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-10",
@@ -5425,7 +5139,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-11-132",
+      "flight_id": "VCE-BRU-2027-03-11-122",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-11",
@@ -5440,7 +5154,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-11-133",
+      "flight_id": "VCE-BRU-2027-03-11-123",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-11",
@@ -5455,7 +5169,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-12-134",
+      "flight_id": "VCE-BRU-2027-03-12-124",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-12",
@@ -5470,7 +5184,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-12-135",
+      "flight_id": "VCE-BRU-2027-03-12-125",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-12",
@@ -5485,7 +5199,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-13-136",
+      "flight_id": "VCE-BRU-2027-03-13-126",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-13",
@@ -5500,7 +5214,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-13-137",
+      "flight_id": "VCE-BRU-2027-03-13-127",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-13",
@@ -5515,7 +5229,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-14-138",
+      "flight_id": "VCE-BRU-2027-03-14-128",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-14",
@@ -5530,7 +5244,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-15-139",
+      "flight_id": "VCE-BRU-2027-03-15-129",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-15",
@@ -5545,7 +5259,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-15-140",
+      "flight_id": "VCE-BRU-2027-03-15-130",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-15",
@@ -5560,7 +5274,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-16-141",
+      "flight_id": "VCE-BRU-2027-03-16-131",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-16",
@@ -5575,7 +5289,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-17-142",
+      "flight_id": "VCE-BRU-2027-03-17-132",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-17",
@@ -5590,7 +5304,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-18-143",
+      "flight_id": "VCE-BRU-2027-03-18-133",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-18",
@@ -5605,7 +5319,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-18-144",
+      "flight_id": "VCE-BRU-2027-03-18-134",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-18",
@@ -5620,7 +5334,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-19-145",
+      "flight_id": "VCE-BRU-2027-03-19-135",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-19",
@@ -5635,7 +5349,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-19-146",
+      "flight_id": "VCE-BRU-2027-03-19-136",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-19",
@@ -5650,7 +5364,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-20-147",
+      "flight_id": "VCE-BRU-2027-03-20-137",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-20",
@@ -5665,7 +5379,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-20-148",
+      "flight_id": "VCE-BRU-2027-03-20-138",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-20",
@@ -5680,7 +5394,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-21-149",
+      "flight_id": "VCE-BRU-2027-03-21-139",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-21",
@@ -5695,7 +5409,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-22-150",
+      "flight_id": "VCE-BRU-2027-03-22-140",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-22",
@@ -5710,7 +5424,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-22-151",
+      "flight_id": "VCE-BRU-2027-03-22-141",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-22",
@@ -5725,7 +5439,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-23-152",
+      "flight_id": "VCE-BRU-2027-03-23-142",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-23",
@@ -5740,7 +5454,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-24-153",
+      "flight_id": "VCE-BRU-2027-03-24-143",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-24",
@@ -5755,7 +5469,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-25-154",
+      "flight_id": "VCE-BRU-2027-03-25-144",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-25",
@@ -5770,7 +5484,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-25-155",
+      "flight_id": "VCE-BRU-2027-03-25-145",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-25",
@@ -5785,7 +5499,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-26-156",
+      "flight_id": "VCE-BRU-2027-03-26-146",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-26",
@@ -5800,7 +5514,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-26-157",
+      "flight_id": "VCE-BRU-2027-03-26-147",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-26",
@@ -5815,7 +5529,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-27-158",
+      "flight_id": "VCE-BRU-2027-03-27-148",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-27",
@@ -5830,7 +5544,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-27-159",
+      "flight_id": "VCE-BRU-2027-03-27-149",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-27",
@@ -5845,7 +5559,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-28-160",
+      "flight_id": "VCE-BRU-2027-03-28-150",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-28",
@@ -5860,7 +5574,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-29-161",
+      "flight_id": "VCE-BRU-2027-03-29-151",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-29",
@@ -5875,7 +5589,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-29-162",
+      "flight_id": "VCE-BRU-2027-03-29-152",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-29",
@@ -5890,7 +5604,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-03-30-163",
+      "flight_id": "VCE-BRU-2027-03-30-153",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-30",
@@ -5905,7 +5619,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-03-31-164",
+      "flight_id": "VCE-BRU-2027-03-31-154",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-03-31",
@@ -5920,7 +5634,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-01-165",
+      "flight_id": "VCE-BRU-2027-04-01-155",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-01",
@@ -5935,7 +5649,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-01-166",
+      "flight_id": "VCE-BRU-2027-04-01-156",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-01",
@@ -5950,7 +5664,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-02-167",
+      "flight_id": "VCE-BRU-2027-04-02-157",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-02",
@@ -5965,7 +5679,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-02-168",
+      "flight_id": "VCE-BRU-2027-04-02-158",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-02",
@@ -5980,7 +5694,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-02-169",
+      "flight_id": "VCE-BRU-2027-04-02-159",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-02",
@@ -5995,7 +5709,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-03-170",
+      "flight_id": "VCE-BRU-2027-04-03-160",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-03",
@@ -6010,7 +5724,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-03-171",
+      "flight_id": "VCE-BRU-2027-04-03-161",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-03",
@@ -6025,7 +5739,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-04-172",
+      "flight_id": "VCE-BRU-2027-04-04-162",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-04",
@@ -6040,7 +5754,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-04-173",
+      "flight_id": "VCE-BRU-2027-04-04-163",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-04",
@@ -6055,7 +5769,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-05-174",
+      "flight_id": "VCE-BRU-2027-04-05-164",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-05",
@@ -6070,7 +5784,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-05-175",
+      "flight_id": "VCE-BRU-2027-04-05-165",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-05",
@@ -6085,7 +5799,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-06-176",
+      "flight_id": "VCE-BRU-2027-04-06-166",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-06",
@@ -6100,7 +5814,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-07-177",
+      "flight_id": "VCE-BRU-2027-04-07-167",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-07",
@@ -6115,7 +5829,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-08-178",
+      "flight_id": "VCE-BRU-2027-04-08-168",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-08",
@@ -6130,7 +5844,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-08-179",
+      "flight_id": "VCE-BRU-2027-04-08-169",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-08",
@@ -6145,7 +5859,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-09-180",
+      "flight_id": "VCE-BRU-2027-04-09-170",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-09",
@@ -6160,7 +5874,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-09-181",
+      "flight_id": "VCE-BRU-2027-04-09-171",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-09",
@@ -6175,7 +5889,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-09-182",
+      "flight_id": "VCE-BRU-2027-04-09-172",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-09",
@@ -6190,7 +5904,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-10-183",
+      "flight_id": "VCE-BRU-2027-04-10-173",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-10",
@@ -6205,7 +5919,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-10-184",
+      "flight_id": "VCE-BRU-2027-04-10-174",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-10",
@@ -6220,7 +5934,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-11-185",
+      "flight_id": "VCE-BRU-2027-04-11-175",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-11",
@@ -6235,7 +5949,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-11-186",
+      "flight_id": "VCE-BRU-2027-04-11-176",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-11",
@@ -6250,7 +5964,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-12-187",
+      "flight_id": "VCE-BRU-2027-04-12-177",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-12",
@@ -6265,7 +5979,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-12-188",
+      "flight_id": "VCE-BRU-2027-04-12-178",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-12",
@@ -6280,7 +5994,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-13-189",
+      "flight_id": "VCE-BRU-2027-04-13-179",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-13",
@@ -6295,7 +6009,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-14-190",
+      "flight_id": "VCE-BRU-2027-04-14-180",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-14",
@@ -6310,7 +6024,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-15-191",
+      "flight_id": "VCE-BRU-2027-04-15-181",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-15",
@@ -6325,7 +6039,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-15-192",
+      "flight_id": "VCE-BRU-2027-04-15-182",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-15",
@@ -6340,7 +6054,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-16-193",
+      "flight_id": "VCE-BRU-2027-04-16-183",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-16",
@@ -6355,7 +6069,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-16-194",
+      "flight_id": "VCE-BRU-2027-04-16-184",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-16",
@@ -6370,7 +6084,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-17-195",
+      "flight_id": "VCE-BRU-2027-04-17-185",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-17",
@@ -6385,7 +6099,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-17-196",
+      "flight_id": "VCE-BRU-2027-04-17-186",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-17",
@@ -6400,7 +6114,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-18-197",
+      "flight_id": "VCE-BRU-2027-04-18-187",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-18",
@@ -6415,7 +6129,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-19-198",
+      "flight_id": "VCE-BRU-2027-04-19-188",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-19",
@@ -6430,7 +6144,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-19-199",
+      "flight_id": "VCE-BRU-2027-04-19-189",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-19",
@@ -6445,7 +6159,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-20-200",
+      "flight_id": "VCE-BRU-2027-04-20-190",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-20",
@@ -6460,7 +6174,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-21-201",
+      "flight_id": "VCE-BRU-2027-04-21-191",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-21",
@@ -6475,7 +6189,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-22-202",
+      "flight_id": "VCE-BRU-2027-04-22-192",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-22",
@@ -6490,7 +6204,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-22-203",
+      "flight_id": "VCE-BRU-2027-04-22-193",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-22",
@@ -6505,7 +6219,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-23-204",
+      "flight_id": "VCE-BRU-2027-04-23-194",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-23",
@@ -6520,7 +6234,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-23-205",
+      "flight_id": "VCE-BRU-2027-04-23-195",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-23",
@@ -6535,7 +6249,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-24-206",
+      "flight_id": "VCE-BRU-2027-04-24-196",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-24",
@@ -6550,7 +6264,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-24-207",
+      "flight_id": "VCE-BRU-2027-04-24-197",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-24",
@@ -6565,7 +6279,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-25-208",
+      "flight_id": "VCE-BRU-2027-04-25-198",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-25",
@@ -6580,7 +6294,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-26-209",
+      "flight_id": "VCE-BRU-2027-04-26-199",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-26",
@@ -6595,7 +6309,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-26-210",
+      "flight_id": "VCE-BRU-2027-04-26-200",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-26",
@@ -6610,7 +6324,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-27-211",
+      "flight_id": "VCE-BRU-2027-04-27-201",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-27",
@@ -6625,7 +6339,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-28-212",
+      "flight_id": "VCE-BRU-2027-04-28-202",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-28",
@@ -6640,7 +6354,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-29-213",
+      "flight_id": "VCE-BRU-2027-04-29-203",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-29",
@@ -6655,7 +6369,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-29-214",
+      "flight_id": "VCE-BRU-2027-04-29-204",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-29",
@@ -6670,7 +6384,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-04-30-215",
+      "flight_id": "VCE-BRU-2027-04-30-205",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-30",
@@ -6685,7 +6399,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-04-30-216",
+      "flight_id": "VCE-BRU-2027-04-30-206",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-04-30",
@@ -6700,7 +6414,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-01-217",
+      "flight_id": "VCE-BRU-2027-05-01-207",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-01",
@@ -6715,7 +6429,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-01-218",
+      "flight_id": "VCE-BRU-2027-05-01-208",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-01",
@@ -6730,7 +6444,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-02-219",
+      "flight_id": "VCE-BRU-2027-05-02-209",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-02",
@@ -6745,7 +6459,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-03-220",
+      "flight_id": "VCE-BRU-2027-05-03-210",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-03",
@@ -6760,7 +6474,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-03-221",
+      "flight_id": "VCE-BRU-2027-05-03-211",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-03",
@@ -6775,7 +6489,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-04-222",
+      "flight_id": "VCE-BRU-2027-05-04-212",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-04",
@@ -6790,7 +6504,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-05-223",
+      "flight_id": "VCE-BRU-2027-05-05-213",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-05",
@@ -6805,7 +6519,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-06-224",
+      "flight_id": "VCE-BRU-2027-05-06-214",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-06",
@@ -6820,7 +6534,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-06-225",
+      "flight_id": "VCE-BRU-2027-05-06-215",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-06",
@@ -6835,7 +6549,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-06-226",
+      "flight_id": "VCE-BRU-2027-05-06-216",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-06",
@@ -6850,7 +6564,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-07-227",
+      "flight_id": "VCE-BRU-2027-05-07-217",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-07",
@@ -6865,7 +6579,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-07-228",
+      "flight_id": "VCE-BRU-2027-05-07-218",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-07",
@@ -6880,7 +6594,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-08-229",
+      "flight_id": "VCE-BRU-2027-05-08-219",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-08",
@@ -6895,7 +6609,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-08-230",
+      "flight_id": "VCE-BRU-2027-05-08-220",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-08",
@@ -6910,7 +6624,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-09-231",
+      "flight_id": "VCE-BRU-2027-05-09-221",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-09",
@@ -6925,7 +6639,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-10-232",
+      "flight_id": "VCE-BRU-2027-05-10-222",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-10",
@@ -6940,7 +6654,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-10-233",
+      "flight_id": "VCE-BRU-2027-05-10-223",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-10",
@@ -6955,7 +6669,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-11-234",
+      "flight_id": "VCE-BRU-2027-05-11-224",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-11",
@@ -6970,7 +6684,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-12-235",
+      "flight_id": "VCE-BRU-2027-05-12-225",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-12",
@@ -6985,7 +6699,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-13-236",
+      "flight_id": "VCE-BRU-2027-05-13-226",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-13",
@@ -7000,7 +6714,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-13-237",
+      "flight_id": "VCE-BRU-2027-05-13-227",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-13",
@@ -7015,7 +6729,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-14-238",
+      "flight_id": "VCE-BRU-2027-05-14-228",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-14",
@@ -7030,7 +6744,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-14-239",
+      "flight_id": "VCE-BRU-2027-05-14-229",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-14",
@@ -7045,7 +6759,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-15-240",
+      "flight_id": "VCE-BRU-2027-05-15-230",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-15",
@@ -7060,7 +6774,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-15-241",
+      "flight_id": "VCE-BRU-2027-05-15-231",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-15",
@@ -7075,7 +6789,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-16-242",
+      "flight_id": "VCE-BRU-2027-05-16-232",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-16",
@@ -7090,7 +6804,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-17-243",
+      "flight_id": "VCE-BRU-2027-05-17-233",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-17",
@@ -7105,7 +6819,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-17-244",
+      "flight_id": "VCE-BRU-2027-05-17-234",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-17",
@@ -7120,7 +6834,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-18-245",
+      "flight_id": "VCE-BRU-2027-05-18-235",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-18",
@@ -7135,7 +6849,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-19-246",
+      "flight_id": "VCE-BRU-2027-05-19-236",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-19",
@@ -7150,7 +6864,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-20-247",
+      "flight_id": "VCE-BRU-2027-05-20-237",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-20",
@@ -7165,7 +6879,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-20-248",
+      "flight_id": "VCE-BRU-2027-05-20-238",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-20",
@@ -7180,7 +6894,7 @@
       "is_best": false
     },
     {
-      "flight_id": "VCE-BRU-2027-05-21-249",
+      "flight_id": "VCE-BRU-2027-05-21-239",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-21",
@@ -7195,7 +6909,7 @@
       "is_best": true
     },
     {
-      "flight_id": "VCE-BRU-2027-05-21-250",
+      "flight_id": "VCE-BRU-2027-05-21-240",
       "origin": "VCE",
       "destination": "BRU",
       "date": "2027-05-21",
